@@ -63,6 +63,20 @@ I'm a freelance **Full-Stack Developer** and Computer Science student with 4 yea
 
 I’m focused on strengthening the engineering behind the interface, from data and APIs to deployment and long-term maintainability.
 
+
+## 🤝 Let's Build Together
+
+Have an idea for a website, web or mobile application, or a custom business system? I'm always interested in collaborating on practical products and solving real problems with technology.
+
+- 💼 **Freelance projects:** Let's turn your requirements into a clear, reliable solution.
+- 🤝 **Collaborations:** Open to working with developers, founders, and teams on meaningful ideas.
+- 🚀 **Product development:** From planning and interface development to backend integration and launch.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/karam-rabie-abaa45445/"><img src="https://img.shields.io/badge/Let's%20Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://ka2410.github.io/Karam_Portfolio/"><img src="https://img.shields.io/badge/Explore-My%20Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" /></a>
+</p>
+
 ---
 
 <div align="center">
