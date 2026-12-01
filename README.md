@@ -5,7 +5,6 @@
   <p>📍 10th of Ramadan City, Egypt</p>
   <p>
     <a href="https://ka2410.github.io/Karam_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/karam-rabie-abaa45445/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://github.com/Ka2410"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   </p>
 </div>
@@ -73,8 +72,8 @@ Have an idea for a website, web or mobile application, or a custom business syst
 - 🚀 **Product development:** From planning and interface development to backend integration and launch.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/karam-rabie-abaa45445/"><img src="https://img.shields.io/badge/Let's%20Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://ka2410.github.io/Karam_Portfolio/"><img src="https://img.shields.io/badge/Explore-My%20Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" /></a>
+  <a href="https://wa.me/201211659075"><img src="https://img.shields.io/badge/Chat%20on-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat on WhatsApp" /></a>
 </p>
 
 ---
