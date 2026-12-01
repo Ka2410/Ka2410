@@ -28,45 +28,40 @@ I'm a freelance **Full-Stack Developer** and Computer Science student with 4 yea
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,nodejs,express,php,laravel,python,django,mysql,postgres,mongodb,firebase,supabase,flutter,git,github,docker,figma&perline=8" alt="Technologies and tools" />
 </p>
 
-## 🚀 Featured Projects
+## 🎯 What I Build
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 RAQMIO</h3>
-      <p>A bilingual Arabic/English website for a technology brand, built as a lightweight static site with a structured content system and production build checks.</p>
-      <p><a href="https://github.com/Ka2410/RAQMIO">Source Code</a> · <a href="https://ka2410.github.io/RAQMIO/">Live Website</a></p>
+      <h3>🌐 Business Websites</h3>
+      <p>Responsive business websites and landing pages that present brands clearly, build trust, and turn visitors into customers.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛍️ EGO</h3>
-      <p>An interactive streetwear storefront prototype featuring a responsive layout, draggable product looks, product browsing, and a working bag interface.</p>
-      <p><a href="https://github.com/Ka2410/EGO">Source Code</a> · <a href="https://ka2410.github.io/EGO/">Live Website</a></p>
+      <h3>⚡ Web Applications</h3>
+      <p>Interactive web apps, admin dashboards, and portals that simplify tasks and make everyday workflows easier to manage.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>☕ KOVA CAFÉ</h3>
-      <p>A premium café website experience designed around the KOVA brand, with a polished visual identity and customer-focused presentation.</p>
-      <p><a href="https://github.com/Ka2410/KOVA-CAFE">Source Code</a></p>
+      <h3>📱 Mobile Applications</h3>
+      <p>Mobile experiences designed around usability, smooth navigation, and practical features for real-world needs.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>📱 MEGAWRAT</h3>
-      <p>A mobile marketplace concept focused on helping people discover listings and services in 10th of Ramadan City.</p>
-      <p><em>Private project</em></p>
+      <h3>🧩 Business Systems</h3>
+      <p>Custom tools for managing operations, data, users, and business processes, shaped around the way each business works.</p>
     </td>
   </tr>
 </table>
 
-<p align="center"><a href="https://ka2410.github.io/Karam_Portfolio/">Explore more of my work in my portfolio →</a></p>
+## 🧠 Currently Exploring
 
-## 📊 GitHub Activity
+- 🏗️ **Backend architecture:** Designing maintainable application structure and reliable server-side workflows.
+- 🔌 **API development:** Building clean, secure APIs and connecting services across applications.
+- 🗄️ **Database design:** Improving data modeling, relationships, and query efficiency.
+- 🔐 **Application security:** Learning stronger authentication, authorization, and practical security patterns.
+- 🚀 **Deployment & performance:** Making applications faster, more reliable, and ready for production.
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ka2410&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Karam's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ka2410&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=Ka2410&hide_border=true&theme=transparent" alt="GitHub streak" />
-</div>
+I’m focused on strengthening the engineering behind the interface, from data and APIs to deployment and long-term maintainability.
 
 ---
 
