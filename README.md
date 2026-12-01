@@ -1,30 +1,29 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=820&lines=Full-Stack+Developer;Web+%26+Mobile+Application+Development;Turning+ideas+into+useful+digital+products" alt="Typing intro" />
-  <h1>Hi, I'm Karam Rabie 👋</h1>
-  <h3>Full-Stack Developer · Web & Mobile Applications</h3>
-  <p>📍 10th of Ramadan City, Egypt</p>
-  <p>
-    <a href="https://ka2410.github.io/Karam_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://github.com/Ka2410"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  </p>
-</div>
+<p align="center">
+  <img src="assets/readme-banner.svg" width="100%" alt="Karam Rabie, Full-Stack Developer" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=35D7FF&center=true&vCenter=true&width=820&lines=Full-Stack+Developer;Web+%26+Mobile+Applications;Business+Systems+%26+Digital+Products;Turning+ideas+into+useful+software" alt="Animated developer introduction" />
+</p>
+
+<p align="center">
+  <a href="https://ka2410.github.io/Karam_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-35D7FF?style=for-the-badge&logo=googlechrome&logoColor=07111e" alt="Portfolio" /></a>
+  <a href="https://wa.me/201211659075"><img src="https://img.shields.io/badge/WhatsApp-Let's%20Talk-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://github.com/Ka2410"><img src="https://img.shields.io/badge/GitHub-Ka2410-171b2b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I'm a freelance **Full-Stack Developer** and Computer Science student with 4 years of hands-on project experience. I build websites, web applications, mobile apps, and business systems, focusing on practical solutions, clean interfaces, and maintainable code.
+I'm **Karam Rabie**, a freelance Full-Stack Developer and Computer Science student based in 10th of Ramadan City, Egypt. I have four years of hands-on freelance project experience, building websites, web applications, mobile experiences, and practical business systems.
 
-- 💻 Interested in full-stack development and building end-to-end products.
-- 📱 Working across web and mobile application development.
-- 🧩 I enjoy turning real business needs into clear, usable software.
-- 🌱 Continuously improving my backend, architecture, and problem-solving skills.
-- 🤝 Open to freelance projects and suitable developer opportunities.
-
-## 🛠️ Technologies & Tools
+I care about the complete product: understanding the problem, shaping the experience, implementing the logic, validating the result, and preparing it for real use.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,nodejs,express,php,laravel,python,django,mysql,postgres,mongodb,firebase,supabase,flutter,git,github,docker,figma&perline=8" alt="Technologies and tools" />
+  <img src="https://img.shields.io/badge/Focus-Product%20Engineering-8b7cff?style=flat-square" alt="Product engineering" />
+  <img src="https://img.shields.io/badge/Approach-Clean%20%26%20Maintainable-35d7ff?style=flat-square" alt="Maintainable code" />
+  <img src="https://img.shields.io/badge/Mode-Learn%20by%20Building-f2c14e?style=flat-square" alt="Learn by building" />
 </p>
 
 ## 🎯 What I Build
@@ -33,52 +32,73 @@ I'm a freelance **Full-Stack Developer** and Computer Science student with 4 yea
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 Business Websites</h3>
-      <p>Responsive business websites and landing pages that present brands clearly, build trust, and turn visitors into customers.</p>
+      <p>Responsive websites and landing pages that communicate a brand clearly, explain its value, and guide visitors toward useful actions.</p>
     </td>
     <td width="50%" valign="top">
       <h3>⚡ Web Applications</h3>
-      <p>Interactive web apps, admin dashboards, and portals that simplify tasks and make everyday workflows easier to manage.</p>
+      <p>Interactive dashboards, portals, and web tools that organize information and simplify everyday workflows.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>📱 Mobile Applications</h3>
-      <p>Mobile experiences designed around usability, smooth navigation, and practical features for real-world needs.</p>
+      <p>Mobile experiences with practical navigation, clear states, and interfaces designed around real user needs.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🧩 Business Systems</h3>
-      <p>Custom tools for managing operations, data, users, and business processes, shaped around the way each business works.</p>
+      <p>Custom operational tools for handling users, content, services, reports, and business processes.</p>
     </td>
   </tr>
 </table>
 
+## 🧰 Technology Map
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,nodejs,express,php,laravel,python,django,mysql,postgres,mongodb,firebase,supabase,flutter,git,github,docker,figma&perline=8" alt="Technology icons" />
+</p>
+
+<details>
+  <summary><strong>How I think about the stack</strong></summary>
+
+  | Layer | Focus |
+  |---|---|
+  | Interface | Accessible layouts, responsive behavior, reusable components |
+  | Application | State, validation, user flows, and clear error handling |
+  | Backend & APIs | Business rules, integrations, authentication boundaries |
+  | Data | Relational modeling, queries, and data consistency |
+  | Delivery | Git, testing, deployment, and production-readiness checks |
+
+  The icons above represent technologies I work with or explore. They are not a claim that every technology is used at the same depth in every project.
+</details>
+
 ## 🧠 Currently Exploring
 
-- 🏗️ **Backend architecture:** Designing maintainable application structure and reliable server-side workflows.
-- 🔌 **API development:** Building clean, secure APIs and connecting services across applications.
-- 🗄️ **Database design:** Improving data modeling, relationships, and query efficiency.
-- 🔐 **Application security:** Learning stronger authentication, authorization, and practical security patterns.
-- 🚀 **Deployment & performance:** Making applications faster, more reliable, and ready for production.
+- **Backend architecture:** organizing application logic into maintainable boundaries.
+- **API engineering:** validation, authorization, consistent contracts, and integrations.
+- **Database design:** relationships, query efficiency, and reliable data workflows.
+- **Application security:** authentication, access control, and safer client/server boundaries.
+- **Deployment & performance:** testing, observability, and production-focused delivery.
 
-I’m focused on strengthening the engineering behind the interface, from data and APIs to deployment and long-term maintainability.
+## 🔁 My Engineering Loop
 
+```mermaid
+flowchart LR
+    A[Understand the problem] --> B[Plan the experience]
+    B --> C[Design the interface]
+    C --> D[Build application logic]
+    D --> E[Test and refine]
+    E --> F[Deploy and improve]
+```
+
+I prefer small, reviewable changes, explicit assumptions, useful tests, and documentation that explains not only *what* a project does, but *why* it is built that way.
 
 ## 🤝 Let's Build Together
 
-Have an idea for a website, web or mobile application, or a custom business system? I'm always interested in collaborating on practical products and solving real problems with technology.
-
-- 💼 **Freelance projects:** Let's turn your requirements into a clear, reliable solution.
-- 🤝 **Collaborations:** Open to working with developers, founders, and teams on meaningful ideas.
-- 🚀 **Product development:** From planning and interface development to backend integration and launch.
+Have a product idea, a business workflow that needs simplifying, or a website that should do more than look good? I'm open to freelance projects, thoughtful collaborations, and suitable developer opportunities.
 
 <p align="center">
-  <a href="https://ka2410.github.io/Karam_Portfolio/"><img src="https://img.shields.io/badge/Explore-My%20Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" /></a>
-  <a href="https://wa.me/201211659075"><img src="https://img.shields.io/badge/Chat%20on-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat on WhatsApp" /></a>
+  <a href="https://ka2410.github.io/Karam_Portfolio/"><img src="https://img.shields.io/badge/OPEN-Portfolio-35D7FF?style=for-the-badge&logo=googlechrome&logoColor=07111e" alt="Open portfolio" /></a>
+  <a href="https://wa.me/201211659075"><img src="https://img.shields.io/badge/START-A%20WhatsApp%20Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Start a WhatsApp chat" /></a>
 </p>
 
----
-
-<div align="center">
-  <p><strong>Building useful things, one commit at a time.</strong></p>
-  <p>Thanks for stopping by! ⭐</p>
-</div>
+<p align="center"><sub>Code • Create • Improve • Repeat</sub></p>
