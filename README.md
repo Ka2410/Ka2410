@@ -71,9 +71,12 @@ My approach is product-minded: understand the problem, shape a clear experience,
 ---
 
 <p align="center"><sub>03 / BEYOND THE CODE</sub></p>
-<h2 align="center">ENTER THE <font color="#ffb400">DEV LIFE SIMULATOR</font></h2>
-<p align="center">A living isometric developer office. Watch the simulation, interact with the workspace, complete tasks and ship builds.</p>
-<p align="center"><a href="https://ka2410.github.io/Karam_Portfolio/dev-life-simulator/"><b>▶ PLAY DEV LIFE SIMULATOR</b></a></p>
+<h2 align="center">DEV LIFE <font color="#ffb400">RUN</font></h2>
+<p align="center"><sub>A LITTLE PIXEL OF THE DEVELOPER LIFE. ALWAYS IN MOTION.</sub></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ka2410/Ka2410/main/assets/dev-life-run.svg" width="100%" alt="Animated developer running through a terminal-inspired game scene">
+</p>
 
 ---
 
