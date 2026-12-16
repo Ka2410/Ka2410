@@ -15,7 +15,6 @@
 
 <p align="right">
   <a href="#about">ABOUT</a> &nbsp; / &nbsp;
-  <a href="#selected-work">SELECTED WORK</a> &nbsp; / &nbsp;
   <a href="#toolkit">TOOLKIT</a> &nbsp; / &nbsp;
   <a href="#contact">CONTACT</a>
 </p>
@@ -46,83 +45,6 @@ My approach is product-minded: understand the problem, shape a clear experience,
   &nbsp; · &nbsp;
   <a href="https://ka2410.github.io/Karam_Portfolio/"><b>VISIT PORTFOLIO ↗</b></a>
 </p>
-
----
-
-<a id="selected-work"></a>
-<p align="center"><sub>02 / SELECTED WORK</sub></p>
-
-<h2 align="center">FEATURED <font color="#ffb400">PROJECTS</font></h2>
-<p align="center"><sub>PRODUCTS · PLATFORMS · DIGITAL EXPERIENCES</sub></p>
-
-<table width="100%" cellpadding="8">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://megawrat.online/"><img src="https://raw.githubusercontent.com/Ka2410/Karam_Portfolio/main/img/work/mega-d.webp" width="100%" alt="MEGAWRAT project preview"></a>
-      <h3>MEGAWRAT</h3>
-      <sub>LOCAL MARKETPLACE · WEB APP / PWA</sub>
-      <p>A local digital marketplace for 10th of Ramadan, connecting residents with listings, services and community tools.</p>
-      <a href="https://megawrat.online/">OPEN PROJECT ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://team-hm.com/login"><img src="https://raw.githubusercontent.com/Ka2410/Karam_Portfolio/main/img/work/hm-d.webp" width="100%" alt="Human Machines project preview"></a>
-      <h3>HUMAN MACHINES</h3>
-      <sub>MEMBER PLATFORM</sub>
-      <p>A coaching platform experience that brings diet, training and progress into one member journey.</p>
-      <a href="https://team-hm.com/login">OPEN PROJECT ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://ka2410.github.io/EGO/"><img src="https://raw.githubusercontent.com/Ka2410/Karam_Portfolio/main/img/work/ego-d.webp" width="100%" alt="EGO project preview"></a>
-      <h3>EGO</h3>
-      <sub>FASHION STOREFRONT</sub>
-      <p>A streetwear shopping experience with product discovery, filters, wishlist and shopping bag.</p>
-      <a href="https://ka2410.github.io/EGO/">OPEN PROJECT ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://off-plan.sa/"><img src="https://raw.githubusercontent.com/Ka2410/Karam_Portfolio/main/img/work/off-d.webp" width="100%" alt="Off Plan project preview"></a>
-      <h3>OFF PLAN</h3>
-      <sub>REAL ESTATE PORTAL · AR / EN</sub>
-      <p>A property discovery platform for off-plan projects, deals, resale listings and enquiries.</p>
-      <a href="https://off-plan.sa/">OPEN PROJECT ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://alzamiliah.com/ar"><img src="https://raw.githubusercontent.com/Ka2410/Karam_Portfolio/main/img/work/alz-d.webp" width="100%" alt="Alzamiliah project preview"></a>
-      <h3>ALZAMILIAH</h3>
-      <sub>REAL ESTATE CORPORATE WEBSITE</sub>
-      <p>A corporate digital presence for a real-estate development and investment company.</p>
-      <a href="https://alzamiliah.com/ar">OPEN PROJECT ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://towertop-eg.com"><img src="https://raw.githubusercontent.com/Ka2410/Karam_Portfolio/main/img/work/tt-d.webp" width="100%" alt="Tower Top project preview"></a>
-      <h3>TOWER TOP</h3>
-      <sub>CONSTRUCTION & FINISHING</sub>
-      <p>A company website presenting services, completed work and customer enquiry paths.</p>
-      <a href="https://towertop-eg.com">OPEN PROJECT ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://ka2410.github.io/KOVA-CAFE/"><img src="https://raw.githubusercontent.com/Ka2410/Karam_Portfolio/main/img/work/kova-d.webp" width="100%" alt="KOVA Cafe project preview"></a>
-      <h3>KOVA CAFÉ</h3>
-      <sub>HOSPITALITY · BRAND EXPERIENCE</sub>
-      <p>A café website built around brand storytelling, menu browsing and table reservations.</p>
-      <a href="https://ka2410.github.io/KOVA-CAFE/">OPEN PROJECT ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://dermazone.clinic/"><img src="https://raw.githubusercontent.com/Ka2410/Karam_Portfolio/main/img/work/dz-d.webp" width="100%" alt="Derma Zone project preview"></a>
-      <h3>DERMA ZONE</h3>
-      <sub>HEALTHCARE WEBSITE · AR / EN</sub>
-      <p>A bilingual clinic website for services, medical team information and appointment requests.</p>
-      <a href="https://dermazone.clinic/">OPEN PROJECT ↗</a>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><a href="https://ka2410.github.io/Karam_Portfolio/"><b>VIEW ALL PROJECT DETAILS&nbsp; →</b></a></p>
 
 ---
 
