@@ -49,7 +49,7 @@ My approach is product-minded: understand the problem, shape a clear experience,
 ---
 
 <a id="toolkit"></a>
-<p align="center"><sub>03 / THE TOOLKIT</sub></p>
+<p align="center"><sub>02 / THE TOOLKIT</sub></p>
 
 <h2 align="center">TOOLS & <font color="#ffb400">TECHNOLOGIES</font></h2>
 <p align="center"><sub>THE BUILDING BLOCKS</sub></p>
@@ -70,10 +70,7 @@ My approach is product-minded: understand the problem, shape a clear experience,
 
 ---
 
-
----
-
-<p align="center"><sub>04 / BEYOND THE CODE</sub></p>
+<p align="center"><sub>03 / BEYOND THE CODE</sub></p>
 <h2 align="center">ENTER THE <font color="#ffb400">DEV LIFE SIMULATOR</font></h2>
 <p align="center">A living isometric developer office. Watch the simulation, interact with the workspace, complete tasks and ship builds.</p>
 <p align="center"><a href="https://ka2410.github.io/Karam_Portfolio/dev-life-simulator/"><b>▶ PLAY DEV LIFE SIMULATOR</b></a></p>
@@ -81,7 +78,7 @@ My approach is product-minded: understand the problem, shape a clear experience,
 ---
 
 <a id="contact"></a>
-<p align="center"><sub>05 / CONTACT</sub></p>
+<p align="center"><sub>04 / CONTACT</sub></p>
 
 <h2 align="center">LET'S <font color="#ffb400">WORK TOGETHER</font></h2>
 <p align="center">Have a project, product idea or collaboration in mind?</p>
