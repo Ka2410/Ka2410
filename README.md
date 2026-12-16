@@ -71,11 +71,11 @@ My approach is product-minded: understand the problem, shape a clear experience,
 ---
 
 <p align="center"><sub>03 / BEYOND THE CODE</sub></p>
-<h2 align="center">DEV LIFE <font color="#ffb400">RUN</font></h2>
-<p align="center"><sub>A LITTLE PIXEL OF THE DEVELOPER LIFE. ALWAYS IN MOTION.</sub></p>
+<h2 align="center">THE <font color="#ffb400">DEV WORKSPACE</font></h2>
+<p align="center"><sub>AFTER HOURS. DEEP FOCUS. BUILDING WHAT'S NEXT.</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ka2410/Ka2410/main/assets/dev-life-run.svg" width="100%" alt="Animated developer running through a terminal-inspired game scene">
+  <img src="https://raw.githubusercontent.com/Ka2410/Ka2410/main/assets/dev-life-run.svg" width="100%" alt="Animated cyberpunk developer workstation with live code, terminal and neon city">
 </p>
 
 ---
