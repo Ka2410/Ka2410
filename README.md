@@ -70,16 +70,6 @@ My approach is product-minded: understand the problem, shape a clear experience,
 
 ---
 
-<p align="center"><sub>03 / BEYOND THE CODE</sub></p>
-<h2 align="center">THE <font color="#ffb400">OPEN WORLD</font></h2>
-<p align="center"><sub>ONE DEVELOPER. A WORLD OF THINGS TO BUILD.</sub></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Ka2410/Ka2410/main/assets/aaa-game-world.svg" width="100%" alt="Cinematic open-world game scene featuring Karam Rabie, a developer overlooking a detailed city at sunset">
-</p>
-
----
-
 <a id="contact"></a>
 <p align="center"><sub>04 / CONTACT</sub></p>
 
